@@ -144,7 +144,7 @@ document.getElementById("checkoutButton").addEventListener("click", function() {
     message += "\n\nTerima kasih! 💗";
 
     const whatsappURL =
-        "https://wa.me/" + 81285358741 +
+        "https://wa.me/" + 081285358741 +
         "?text=" + encodeURIComponent(message);
 
     window.open(whatsappURL, "_blank");
